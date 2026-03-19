@@ -1,0 +1,175 @@
+{
+  "project_name": "ProBook - Modern Booking System",
+  "design_philosophy": {
+    "theme": "Midnight Slate",
+    "core_values": [
+      "Precision over Decoration",
+      "Depth over Flatness",
+      "Motion with Meaning"
+    ],
+    "emotional_tone": "The 'Pro' Workplace. Efficient, Calm, High-Contrast."
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Manrope, sans-serif",
+      "weights": [
+        600,
+        700,
+        800
+      ],
+      "usage": "Use for all page titles, card headers, and widget steps.",
+      "letter_spacing": "tracking-tight"
+    },
+    "body": {
+      "font_family": "Inter, sans-serif",
+      "weights": [
+        400,
+        500
+      ],
+      "usage": "Use for all standard text, inputs, and data tables.",
+      "letter_spacing": "tracking-normal"
+    },
+    "mono": {
+      "font_family": "JetBrains Mono, monospace",
+      "weights": [
+        400
+      ],
+      "usage": "Use for time slots, prices, and IDs."
+    }
+  },
+  "colors": {
+    "palette": {
+      "background": "#020617",
+      "surface": "#0f172a",
+      "surface_highlight": "#1e293b",
+      "border": "#1e293b",
+      "primary": "#6366f1",
+      "primary_hover": "#4f46e5",
+      "secondary": "#cbd5e1",
+      "accent": "#8b5cf6",
+      "text_primary": "#f8fafc",
+      "text_secondary": "#94a3b8",
+      "text_muted": "#64748b",
+      "success": "#10b981",
+      "error": "#ef4444",
+      "warning": "#f59e0b"
+    },
+    "gradients": {
+      "primary_action": "linear-gradient(135deg, #6366f1 0%, #4f46e5 100%)",
+      "surface_shine": "linear-gradient(180deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0) 100%)"
+    },
+    "rules": "Never use pure black. Always tint shadows with Indigo. Use borders (1px) to define hierarchy, not just background variations."
+  },
+  "visual_enhancers": {
+    "border_radius": {
+      "base": "0.5rem",
+      "lg": "0.75rem",
+      "xl": "1rem",
+      "full": "9999px"
+    },
+    "shadows": {
+      "card": "0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1)",
+      "float": "0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1)",
+      "glow": "0 0 20px -5px rgba(99, 102, 241, 0.4)"
+    },
+    "glassmorphism": {
+      "enabled": true,
+      "class": "bg-slate-950/70 backdrop-blur-md border border-white/10"
+    }
+  },
+  "layout_strategies": {
+    "dashboard": {
+      "type": "Sidebar Layout",
+      "grid_system": "Bento Grid (Mode B)",
+      "spacing": "Relaxed. Use p-6 or p-8 for containers.",
+      "structure": [
+        "Sidebar (Fixed, Collapsible)",
+        "Top Bar (Context Actions)",
+        "Main Content (Scrollable)"
+      ]
+    },
+    "widget": {
+      "type": "Centered Card / Modal",
+      "max_width": "max-w-md",
+      "animation": "Slide-in steps"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-white hover:bg-primary_hover shadow-[0_0_15px_rgba(99,102,241,0.3)] transition-all active:scale-95",
+      "secondary": "bg-surface_highlight text-text_primary hover:bg-slate-700 border border-white/5",
+      "ghost": "hover:bg-white/5 text-text_secondary hover:text-white"
+    },
+    "cards": {
+      "default": "bg-surface border border-border rounded-xl p-6",
+      "interactive": "bg-surface border border-border rounded-xl p-6 hover:border-primary/50 transition-colors cursor-pointer group"
+    },
+    "inputs": {
+      "style": "bg-slate-950 border border-slate-800 focus:border-primary focus:ring-1 focus:ring-primary rounded-lg h-10 px-4 transition-all"
+    }
+  },
+  "image_urls": {
+    "hero_backgrounds": [
+      {
+        "url": "https://images.unsplash.com/photo-1771813970743-b00459154208",
+        "description": "Abstract Blue/Purple Gradient - Use for Auth Page Background or Widget Header",
+        "category": "texture"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1536520843734-bfb7a8a3ebcf",
+        "description": "Dark Leather Texture - Use for Barber/Salon specific sections",
+        "category": "texture"
+      }
+    ],
+    "demo_content": [
+      {
+        "url": "https://images.unsplash.com/photo-1549663369-22ac6b052faf",
+        "description": "Barber in action - Use for 'Service Management' demo card",
+        "category": "demo"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1771270759486-1f7703945072",
+        "description": "Modern Conference Room - Use for 'Consulting' demo card",
+        "category": "demo"
+      }
+    ]
+  },
+  "icons": {
+    "library": "lucide-react",
+    "style": "Stroke width 1.5px or 2px. Size 16px (sm) to 24px (lg)."
+  },
+  "motion": {
+    "library": "framer-motion",
+    "transitions": {
+      "default": {
+        "type": "spring",
+        "stiffness": 300,
+        "damping": 30
+      },
+      "page_load": {
+        "initial": {
+          "opacity": 0,
+          "y": 10
+        },
+        "animate": {
+          "opacity": 1,
+          "y": 0
+        },
+        "transition": {
+          "duration": 0.4
+        }
+      }
+    }
+  },
+  "universal_guidelines_for_main_agent": [
+    "DO NOT use generic gradients. Use the defined palette.",
+    "DO NOT center text unless it's a specific hero title. Left align by default.",
+    "Use 'sonner' for all toast notifications.",
+    "Use 'recharts' for any analytics visualization.",
+    "Use 'dnd-kit' for the Drag & Drop Calendar features.",
+    "Ensure all interactive elements have data-testid attributes.",
+    "The Booking Widget must be a separate, cleanly isolated component structure to ensure embeddability.",
+    "Use 'date-fns' for all date formatting and manipulation."
+  ],
+  "instructions_to_main_agent": "Start by setting up the global theme variables in index.css to match the 'Midnight Slate' palette. Then build the Layout shell. Proceed to build the Dashboard (Services, Calendar with dnd-kit). Finally, build the Embeddable Widget using the specific step-by-step flow."
+}
